@@ -1,8 +1,20 @@
+<div align="center">
+
+<img src="docs/images/cover.webp" width="100%" alt="Tour and Travel API cover with a sample of its code">
+
 # Tour and Travel API
 
-API for a tour and travel booking system: packages, bookings, reviews and SSLCommerz payments. Built with Express.
+**Packages, bookings, reviews and payments for a tour company**
 
-**Live:** https://tour-and-travel-server-sigma.vercel.app
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+
+<a href="https://tour-and-travel-server-sigma.vercel.app"><b>Live API</b></a> &nbsp;·&nbsp; <a href="https://github.com/imamhossenbu/tour_and_travel_management_sysytem"><b>tour_and_travel_management_sysytem</b></a>
+
+</div>
+
+---
 
 ## Features
 
